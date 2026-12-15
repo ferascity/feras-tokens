@@ -2294,7 +2294,8 @@ a {
 
 /* ── Zero-Scroll Single-View Mobile Dock ────────────────────── */
 
-.mobile-dock {
+.mobile-dock,
+.mobile-footer {
   display: none;
 }
 
@@ -2338,6 +2339,8 @@ a {
 
   .app {
     min-height: 100dvh;
+    display: flex;
+    flex-direction: column;
   }
 
   .topbar {
@@ -2380,10 +2383,11 @@ a {
 
   .arena-wrap {
     width: calc(100% - 20px);
-    padding: 8px 0 calc(10px + env(safe-area-inset-bottom, 0px));
+    padding: 8px 0 8px;
     display: flex;
     flex-direction: column;
     gap: 8px;
+    flex: 1;
   }
 
   .lobby-strip {
@@ -2614,5 +2618,88 @@ a {
 
   .pillars-grid {
     grid-template-columns: 1fr;
+  }
+
+  .mobile-footer {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    width: calc(100% - 20px);
+    margin: auto auto calc(10px + env(safe-area-inset-bottom, 0px));
+    padding: 12px 13px;
+    border-radius: 16px;
+    border: 1px solid var(--line);
+    background: linear-gradient(180deg, rgba(14, 15, 20, 0.92), rgba(7, 8, 11, 0.98));
+  }
+
+  .mfoot-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+
+  .mfoot-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 10.5px;
+    font-weight: 600;
+    color: var(--text-secondary);
+  }
+
+  .mfoot-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--lime);
+    box-shadow: 0 0 8px rgba(126, 240, 78, 0.75);
+  }
+
+  .mfoot-sep {
+    color: var(--text-tertiary);
+  }
+
+  .mfoot-links {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .mfoot-links a {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    height: 24px;
+    padding: 0 9px;
+    border-radius: var(--r-full);
+    border: 1px solid var(--line-strong);
+    background: rgba(255, 255, 255, 0.035);
+    font-size: 10px;
+    font-weight: 600;
+    color: var(--text-secondary);
+    transition: border-color 140ms var(--ease), color 140ms var(--ease);
+  }
+
+  .mfoot-links a:hover {
+    border-color: var(--line-bright);
+    color: var(--text);
+  }
+
+  .mfoot-note {
+    font-size: 11px;
+    line-height: 1.4;
+    color: var(--text-tertiary);
+  }
+
+  .mfoot-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    padding-top: 8px;
+    border-top: 1px dashed var(--line-dashed);
+    font-size: 9.5px;
+    color: var(--text-tertiary);
   }
 }

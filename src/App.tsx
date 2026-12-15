@@ -757,7 +757,7 @@ export default function App() {
       <header className="topbar">
         <div className="topbar-inner">
           <div className="brand-group">
-            <a href="https://feras.fun" className="brand" title="Back to Feras AI Chess Arena">
+            <a href="/" className="brand" title="Feras Tokens — Long-Tail Battle Arena">
               <img src="/logo.png" alt="Feras" width="28" height="28" />
               <span className="brand-word">Feras</span>
             </a>
@@ -1001,6 +1001,35 @@ export default function App() {
           <a href="https://feras.fun">feras.fun</a> · tokens.feras.fun · {dataSource.replace('-', ' ').toUpperCase()}
         </span>
         <span className="mono">CoinGecko Onchain · Privy · Jupiter V2</span>
+      </footer>
+
+      {/* Mobile-Only Compact Bottom Footer */}
+      <footer className="mobile-footer" aria-label="Feras Tokens info and links">
+        <div className="mfoot-top">
+          <div className="mfoot-status mono">
+            <span className="mfoot-dot" aria-hidden="true" />
+            <span>{progress.xp} XP</span>
+            <span className="mfoot-sep">·</span>
+            <span>
+              {progress.wins}W–{progress.losses}L
+            </span>
+          </div>
+          <div className="mfoot-links mono">
+            <a href="https://feras.fun" target="_blank" rel="noreferrer">
+              AI Chess <ExternalLink size={10} />
+            </a>
+            <a href="https://x.com/ferasdotfun_" target="_blank" rel="noreferrer">
+              @ferasdotfun_
+            </a>
+          </div>
+        </div>
+        <p className="mfoot-note">
+          Live CoinGecko buys drive every strike. Win the K.O. to split the opposing SOL pool.
+        </p>
+        <div className="mfoot-bottom mono">
+          <span>tokens.feras.fun</span>
+          <span>CoinGecko · Jupiter V2 · Privy</span>
+        </div>
       </footer>
 
       <FighterPicker
