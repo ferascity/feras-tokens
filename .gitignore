@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.vercel/
+.env
+.env.local
+.env.*.local
+*.log
+.DS_Store
+launch-video/node_modules/
+launch-video/renders/
+launch-video/.hyperframes/
+feras-tokens-launch.mp4
+launch-video/
+package-lock.json
